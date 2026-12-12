@@ -82,7 +82,7 @@ La idea que me propuso no solo era sensata, sino que se me presentó como una re
 
 Y se quedó callado.
 
-Solo se escuchaba el ruido del agua salpicando sobre sí misma dentro de los baldes. Era raro. Adentro de mi cabeza pensaba, en su más expresión. Si no hablo, pensaba. Pero no elegía qué pensar. Solo podía escuchar el recuerdo de los pensamientos que había tenido.
+Solo se escuchaba el ruido del agua salpicando sobre sí misma dentro de los baldes. Era raro. Adentro de mi cabeza pensaba, en su más grande expresión. Si no hablo, pensaba. Pero no elegía qué pensar. Solo podía escuchar el recuerdo de los pensamientos que había tenido.
 
 —Estoy asustado —confiesa—. ¿Te molesta si hablamos?
 
