@@ -13,6 +13,7 @@ nav:
   - No-ficción:
     - autocomplete.md
     - Dairik: dairik.md
+    - Uriel: uriel.md
 
 theme:
   name: material
@@ -44,3 +45,6 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
