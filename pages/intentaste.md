@@ -2,23 +2,23 @@
 
 Desde arriba, tanto los que escuchan sentados como los que tocan en el escenario se ven igual de diminutos. Siendo honesto, aunque estuvieran cerca igual no les prestaría atención dado que, en realidad, como tantas otras veces, me dejé llevar por compromiso. Julia, una amiga de la secundaria, me regaló la entrada. Toca, o al menos lo intenta, el saxo en la orquesta de Jazz, pero reconoce su propia incapacidad musical.
 
-Es justamente eso lo que permitió siempre que la respete, la consciencia de su propia inutilidad. Aunque siendo justo también ayuda el hecho de que pinte de una manera hermosa. Un trazo que refleja perfectamente su voluntad. Entre esta y la pintura, entre su idea mental y el lienzo, no existe la distancia. Pararse frente a un cuadro suyo implica necesariamente ser absorbido por sus colores.
+Es justamente eso lo que permitió siempre que la respete, la consciencia de su propia inutilidad. Aunque siendo justo, también ayuda el hecho de que pinte de una manera hermosa. Tiene un trazo que refleja perfectamente su voluntad. Entre esta y la pintura, entre su idea mental y el lienzo, no existe la distancia. Pararse frente a un cuadro suyo implica necesariamente ser absorbido por sus colores.
 
-Al escuchar a su orquesta prefiero, en cambio, concentrarme únicamente en aplicar con sumo cuidado presión a los lados de un grano de mi cachete. La tarea es dificultosa. Lo ideal es que no quede marca, pero si queda, todavía es posible regodearse en haber dejado un impecable agujero circular. Al fin y al cabo, ya de por sí estamos hablando de una imperfección facial que continuamente recuerda que si algo no suma es mejor que desaparezca.
+Al escuchar a su orquesta prefiero, en cambio, concentrarme únicamente en aplicar con sumo cuidado presión a los lados de un grano de mi cachete. La tarea es dificultosa. Lo ideal es que no quede marca, pero si queda, todavía es posible regodearse en haber dejado un impecable agujero circular. Al fin y al cabo, ya de por sí estamos hablando de una imperfección facial que continuamente recuerda que si algo no suma, es mejor que desaparezca.
 
-Por desgracia o por fortuna, no tocaron lo suficiente y nadie pide un bis. No logro completar mi pasatiempo. Tampoco estoy tan interesado en explotar el grano como para torturarme a mí mismo. Me pongo la campera y vuelvo a casa. O eso pensaba, ingenuamente. Otros, con abrigos aún en mano, charlan en el pasillo. Permiso, pido, pero ríen y comentan con efusividad la misma mierda que escuchamos todos.
+Por desgracia o por fortuna, no tocaron lo suficiente y nadie pide un bis. No logro completar mi pasatiempo. Tampoco estoy tan interesado en explotar el grano como para torturarme a mí mismo. Me pongo la campera y vuelvo a casa. O eso pensaba ingenuamente. Otros, con abrigos aún en mano, charlan en el pasillo. Permiso, pido, pero ríen y comentan con efusividad la misma mierda que escuchamos todos.
 
-Logro, por fin, abrirme paso hacia la salida, pero desde dentro del edificio diviso a Julia esperando.
+Logro por fin abrirme paso hacia la salida, pero desde dentro del edificio diviso a Julia esperando.
 
 —¿Una mierda? —adivina.
 
 Me río hipócritamente para darle a entender que no estuvo mal, pero no lo digo.
 
-Un chica apoya la mano en el único hombro que deja al descubierto el vestido de Julia y pregunta:
+Una chica apoya la mano en el único hombro que deja al descubierto el vestido de Julia y pregunta:
 
 —¿Y?
 
-Como siempre reconozco ese instante en el que se nos permite escapar de una conversación con un desconocido, pero a veces no pongo suficiente antipatía en mi expresión, porque insiste:
+Como siempre reconozco ese instante en el que se nos permite escapar de una conversación con un desconocido, pero no alcanzo a escudarme con mi usual antipatía porque insiste:
 
 —¿Qué te pareció lo que tocamos?
 
@@ -26,7 +26,7 @@ Y no sé bien si es el hecho de que se haya incluido en el grupo de músicos que
 
 —Me gustó mucho.
 
-Que no es cierto, ni mucho menos. Debería haber sido honesto y explicarle que me pareció digno de ella, sin confesar que en la secundaria la había burlado tantas veces con la misma ambigüedad. Y es que su rostro, tan blando, pareciera siempre a punto de torcerse en una mueca de disgusto insalvable.
+Que no es cierto, ni mucho menos. Debería haber sido honesto y explicarle que me pareció "digno de ella", sin confesar que en la secundaria la había burlado tantas veces con la misma ambigüedad. Y es que su rostro, tan blando, pareciera siempre a punto de torcerse en una mueca de disgusto insalvable.
 
 —¡¿Te acordás de Nadia?! —grita Julia como si fuera imposible el correcto funcionamiento de mi memoria.
 
@@ -34,19 +34,19 @@ Que no es cierto, ni mucho menos. Debería haber sido honesto y explicarle que m
 
 Reímos los tres, porque es más fácil eludir todo con un chiste que tener que escucharlas exigir que explique mi falta de interés.
 
-—Te voy a obligar entonces a que la acompañes a tomar el colectivo —mira al celular—, porque yo tengo que irme —abro la boca—. Y no, tenés que acompañarla— adivina otra vez.
+—Te voy a obligar entonces a que la acompañes a tomar el colectivo —mira al celular—, porque yo tengo que irme —abro la boca—. Y no, tenés que acompañarla —adivina otra vez.
 
 Sonrío levemente y esto le basta a Julia y a su único hombro desnudo para saludar e irse dejándonos a solas entre tanta gente.
 
-Nadia, extrañamente, fue siempre una compañera de bancos ideal. Con mucho esfuerzo dejaba escapar una pregunta o comentaba alguna estupidez para complacerse con dos o tres monosílabos. Por eso, durante la charla hasta la parada, o mejor dicho la falta de charla, podría seguir explotando mi grano. Si había algo que resultaba tedioso, sin embargo, era acordar algo con ella. Tener que escarbar en su mutismo.
+Nadia, extrañamente, fue siempre una compañera de bancos ideal. Con mucho esfuerzo dejaba escapar una pregunta o comentaba alguna estupidez para complacerse con dos o tres monosílabos. Por eso, durante la charla hasta la parada, o mejor dicho la falta de charla, podría seguir explotando mi grano. Si había algo que resultaba tedioso, sin embargo, era acordar algo con ella: tener que escarbar en su mutismo.
 
-—Tomo el ciento cinco—dice y con esto resuelve todo conflicto posible porque yo también tengo que tomar el mismo colectivo.
+—Tomo el ciento cinco —dice y con esto resuelve todo conflicto posible porque yo también tengo que tomar el mismo colectivo.
 
-Enseguida caminamos hacia la parada, hasta me parece impresionante. La juzgué mal, pienso, cambió. Restaba averiguar si el cambio se me presentaba como abrupto porque jamás hubiera imaginado que resolvería todo de manera tan pragmática o si era únicamente la distancia en el tiempo lo que magnificaba la sorpresa.
+Enseguida caminamos hacia la parada, hasta me parece impresionante. La juzgué mal, pienso, cambió. Resta averiguar si el cambio se me presenta como abrupto porque jamás hubiera imaginado que resolvería todo de manera tan pragmática o si es únicamente la distancia en el tiempo lo que magnifica la sorpresa.
 
 —Qué raro que hayas venido.
 
-Por bueno que sea ocultando lo que realmente pienso, algo así descuidaría a cualquiera. Se produjo en algún momento algún pase mágico: o habrían trocado, seguramente, Julia y Nadia de personalidad o quien dice ser Nadia no lo es en realidad. En su rostro un millón de pecas me confirman que me equivoco en mis teorías. Podría pasar la noche contándolas, pero se hunden en los pliegues de la piel hasta desaparecer. Solo ella tiene tantas, lo sé.
+Por bueno que sea ocultando lo que realmente pienso, algo así descuidaría a cualquiera. Se produjo en algún momento algún pase mágico: o habrían trocado, seguramente, Julia y Nadia de personalidad o quien dice ser Nadia no lo es en realidad. En su rostro un millón de pecas me confirman que mis teorías están equivocadas. Podría pasar la noche contándolas, pero se hunden en los pliegues de la piel hasta desaparecer. Solo ella tiene tantas, lo sé.
 
 Ante una situación como esta solo queda ganar tiempo.
 
@@ -54,7 +54,7 @@ Ante una situación como esta solo queda ganar tiempo.
 
 —¿Cómo que por qué? No te hagás.
 
-Algo en su tono confirma que es preciso contestarle con cuidado. Podría, sí, buscar algún motivo, tratar de anticiparme a sus razones, pero aquello únicamente sería aceptar la acusación. El motivo, por lo que sé, podría no existir en absoluto. Lo mejor es que se explique ella misma:
+Algo en su tono confirma que es preciso contestarle con cuidado. Puedo, sí, buscar algún motivo, tratar de anticiparme a sus razones, pero aquello únicamente sería aceptar la acusación. El motivo, por lo que sé, podría no existir en absoluto. Lo mejor es que se explique ella misma:
 
 —No sé de lo que hablás.
 
